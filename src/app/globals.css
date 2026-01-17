@@ -1,3 +1,58 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+.react-calender__title--active{
+font-weight:600
+}
+.rbc-btn-group:first-child{
+    display: none !important;
+}
+.rbc-toolbar-label{
+    text-align: right !important;
+    padding: 0 20px  !important;
+}
+.rbc-btn-group:last-child{
+
+    font-size: 13px;
+}
+.rbc-btn-group:last-child button{
+border: none !important;
+background: #f1f0ff !important;
+margin-left: 2px !important;
+}
+
+.rbc-toobar button.rbc-active{
+    background-color: #dbdafeac !important;
+    box-shadow:  none !important;
+    border: none !important;
+    color: #000 !important;
+}
+.rbc-event{
+    background-color: rgba(221, 160, 221, 0.663) !important;
+}
+.rbc-event:nth-child(1){
+    background-color: rgba(200, 215, 230, 0.434) !important;
+}
+.rbc-event:nth-child(2){
+    background-color: rgb(218, 143, 168) !important;
+}
+.rbc-event:nth-child(3){
+    background-color: pink;
+}
+.rbc-event:nth-child(4){
+    background-color: rgba(152, 251, 152, 0.811) !important;
+}
+.rbc-event:nth-child(5){
+    background-color: plum;
+}
+.rbc-event:nth-child(6){
+    background-color: rgba(228, 192, 127, 0.381) !important;
+}
+.rbc-event:nth-child(7){
+    background-color: rgb(124, 236, 236) !important;
+}
+.rbc-event:nth-child(8){
+    background-color: rgb(231, 158, 182) !important;
+}
